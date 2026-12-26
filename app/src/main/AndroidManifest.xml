@@ -2,6 +2,8 @@
     <application
         android:allowBackup="true"
         android:label="Volume Control"
+        android:icon="@drawable/ic_volume_control"
+        android:roundIcon="@drawable/ic_volume_control"
         android:theme="@style/AppTheme">
         <activity
             android:name=".MainActivity"
